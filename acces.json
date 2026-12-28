@@ -1,3 +1,18 @@
 {
- "comptes": {}
+ "comptes": {
+  "gaston": {
+   "sel": "oDqePnsgQUokaxmxKOezWw",
+   "iterations": 600000,
+   "cle": "ZkrxfnRAWAtiOR25bhW05El_gfDB_QFaAkQz6A7Z4MaKRmHqMu7UQLF-J50nnV62LcQ5M8Gwmp6eRRWo",
+   "cree": "2026-12-28",
+   "vue": "agence"
+  },
+  "redrockmining": {
+   "sel": "5d1r9c35JAlA-rz231UeBA",
+   "iterations": 600000,
+   "cle": "e3XNxaPUycILOPeOrZUnBclGyTGqz5IdSany04tfdq-GBNxamqDgQswrypYzRilXQ52cXQfJicrTKimt",
+   "cree": "2026-12-28",
+   "vue": "agence"
+  }
+ }
 }
