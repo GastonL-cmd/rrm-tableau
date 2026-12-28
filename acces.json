@@ -1,23 +1,9 @@
 {
  "comptes": {
-  "gaston": {
-   "sel": "oDqePnsgQUokaxmxKOezWw",
-   "iterations": 600000,
-   "cle": "ZkrxfnRAWAtiOR25bhW05El_gfDB_QFaAkQz6A7Z4MaKRmHqMu7UQLF-J50nnV62LcQ5M8Gwmp6eRRWo",
-   "cree": "2026-12-28",
-   "vue": "agence"
-  },
   "redrockmining": {
-   "sel": "5d1r9c35JAlA-rz231UeBA",
+   "sel": "B1YVwAl5VgvSGWvYiUKRRQ",
    "iterations": 600000,
-   "cle": "e3XNxaPUycILOPeOrZUnBclGyTGqz5IdSany04tfdq-GBNxamqDgQswrypYzRilXQ52cXQfJicrTKimt",
-   "cree": "2026-12-28",
-   "vue": "agence"
-  },
-  "francois": {
-   "sel": "6J-MupJ5Q55cv0LcKq7_MA",
-   "iterations": 600000,
-   "cle": "zuljJDzUHcJaKttQD-8pWd0QxJIbqgLA9i5cI6ljxlutJ-GnoZGVB768k905EKfi1G51BDjB10ew4kVc",
+   "cle": "ROu-3TC6OT3M1i3BbfBY1-gbNboc6qzVo0K9LmCwxHlOPEUSrsxbKBYHp6P8-4Fz-_yQsnrpYeY9t-fC",
    "cree": "2026-12-28",
    "vue": "agence"
   }
