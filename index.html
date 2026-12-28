@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Red Rock Mining · MorningWay</title><meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0F172A;--mut:#56637A;--line:#E2E8F0;--bg:#F6F7FB;--card:#fff;--blue:#2446C6;--deep:#162A7A;--wash:#DDE4FA;--amber:#F59E0B;--ok:#15803D;--up:#16A34A}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}button,input{font:inherit}a{color:var(--blue);font-weight:600;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:6px}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+.wm{font-weight:800;font-size:20px;letter-spacing:-.02em;color:var(--blue)}.wm i{font-style:normal;color:var(--amber);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+/* connexion */
+.login{max-width:410px;margin:9vh auto 40px;background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 12px 32px rgba(15,23,42,.07)}
+.login .ph{height:150px;background:#1b1512 url(hero.jpg) 50% 78%/cover;position:relative}.login .ph:before{content:"";position:absolute;inset:0;background:rgba(20,12,9,.5)}
+.login .ph img{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:150px}
+.login form{padding:26px 28px 28px;display:grid;gap:14px}.login h1{font-size:21px;letter-spacing:-.01em;color:var(--deep)}.login label{display:grid;gap:6px;font-size:13px;font-weight:600}
+.login input:not([type=checkbox]){font-size:16px;padding:11px 12px;border:1px solid #8E9BB0;border-radius:10px;width:100%}.login .ck{display:flex;align-items:center;gap:8px;font-weight:500;color:var(--mut)}.login .ck input{width:18px;height:18px;margin:0}
+.login button{font-weight:700;padding:13px;border:0;border-radius:10px;background:var(--blue);color:#fff;cursor:pointer}.login .f{font-size:13px;color:var(--mut)}
+/* tête */
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0}
+.out{font-size:13px;font-weight:700;color:var(--blue);background:#fff;border:1px solid #C7D2FE;border-radius:999px;padding:9px 16px;cursor:pointer}
+.hero{position:relative;border-radius:20px;overflow:hidden;color:#fff;background:#1b1512 url(hero.jpg) 0 80%/128% auto}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,12,9,.88) 0,rgba(20,12,9,.62) 40%,rgba(20,12,9,.1) 74%)}
+.hero>div{position:relative;display:flex;flex-direction:column;gap:22px;padding:26px 40px 32px;min-height:380px}
+.hero img{width:128px;display:block}h1.h{font-size:45px;line-height:1.08;letter-spacing:-.03em;font-weight:800;text-wrap:balance;max-width:11em}
+.hero p{font-size:17px;margin-top:12px;max-width:25em}.cd{margin-top:auto;display:flex;align-items:center;gap:14px}.cd b{font-size:46px;line-height:1;font-weight:800;letter-spacing:-.04em}.cd span{font-size:15px;font-weight:600;line-height:1.35}
+/* outils */
+.eco{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;margin-top:14px}.eco li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 11px;min-width:0}
+.eco .l{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.eco svg{width:22px;height:22px;display:block}.eco b{display:block;font-size:13.5px;line-height:1.25}.eco span{display:block;font-size:12.5px;color:var(--mut)}.eco .q{margin:7px 0 1px;font-size:11.5px;line-height:1.3}.eco .h{color:var(--ok);font-weight:700;font-size:13px}
+.eco .al .dot{background:#EA580C!important;animation:none!important}.eco .al .h{color:#9A3412}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--up);flex:none}@media(prefers-reduced-motion:no-preference){.dot{animation:p 1.8s infinite}}@keyframes p{0%{box-shadow:0 0 0 0 rgba(22,163,74,.5)}70%{box-shadow:0 0 0 9px rgba(22,163,74,0)}100%{box-shadow:0 0 0 0 rgba(22,163,74,0)}}
+main{padding-top:48px}section+section{margin-top:56px}
+h2{font-size:28px;letter-spacing:-.02em;line-height:1.2;font-weight:800;text-wrap:balance}h2 i{font-style:normal;color:var(--amber)}.lead{color:var(--mut);max-width:44em;margin:8px 0 20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px}.g2{display:grid;grid-template-columns:1fr 1fr;gap:18px}.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.g32{display:grid;grid-template-columns:3fr 2fr;gap:18px}.mt{margin-top:18px}
+h3{font-size:17px;font-weight:700;line-height:1.35}.s{font-size:14.5px;color:var(--mut)}
+/* phrases clés */
+.key li{display:grid;grid-template-columns:240px 1fr;gap:28px;align-items:center;padding:22px 26px;border-top:1px solid var(--line)}.key li:first-child{border:0}.key{padding:4px 0}
+.key strong{font-size:44px;line-height:1.05;letter-spacing:-.035em;font-weight:800;color:var(--deep);white-space:nowrap}.key h3{font-size:18px}.key p{color:var(--mut);margin-top:3px;font-size:15px}
+.tl li{display:grid;grid-template-columns:130px 1fr;gap:20px;padding:14px 0;border-top:1px solid var(--line)}.tl li:first-child{border:0;padding-top:0}.tl li:last-child{padding-bottom:0}.tl time{font-weight:700;color:var(--deep);font-size:15px}.tl b{display:block}.tl span{color:var(--mut);font-size:15px}.tl li.one{grid-template-columns:1fr}.two{column-gap:48px}
+/* réseaux */
+.net .n{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px}.net .n svg{width:28px;height:28px}.net .p{display:flex;align-items:center;gap:8px;font-size:44px;font-weight:800;letter-spacing:-.035em;line-height:1.1;margin-top:16px;color:var(--ok)}.net .p svg{width:26px;height:26px}
+.ch{position:relative;margin-top:14px}.ch svg{display:block;width:100%;height:auto;overflow:visible}.ch text{font:500 15px "Plus Jakarta Sans",system-ui,sans-serif;fill:var(--mut)}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:#fff;border-radius:8px;padding:7px 10px;font-size:13px;line-height:1.35;white-space:nowrap;transform:translate(-50%,-100%);opacity:0;transition:opacity .12s}
+.posts{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.posts img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px;display:block;background:#1F2933}.posts b{display:block;font-size:14.5px;line-height:1.35;margin-top:10px}.posts span{display:flex;align-items:center;gap:5px;font-size:13px;color:var(--mut);margin-top:4px}.posts svg{width:16px;height:16px}
+/* barres */
+.hb{display:grid;gap:16px;margin-top:18px}.hb .n{font-weight:600;font-size:15px}.hb .b{display:flex;align-items:center;gap:10px;margin-top:4px}.hb .b i{height:22px;background:var(--blue);border-radius:0 4px 4px 0;min-width:4px}.hb .b i.g{background:var(--up)}.hb .b i.o{background:#94A3B8}.hb .b b{font-size:18px;white-space:nowrap}
+.nums div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:13px 0;border-top:1px solid var(--line)}.nums div:first-child{border:0}.nums dt{font-size:15px}.nums dd{font-size:23px;font-weight:700;letter-spacing:-.02em;white-space:nowrap}
+.big{font-size:54px;font-weight:800;letter-spacing:-.04em;line-height:1.05;color:var(--deep)}
+.steps{counter-reset:s;display:grid;gap:16px}.steps li{counter-increment:s;display:grid;grid-template-columns:34px 1fr;gap:14px}.steps li:before{content:counter(s);width:34px;height:34px;border-radius:50%;background:var(--wash);color:var(--deep);font-weight:800;display:grid;place-items:center}
+.meter{height:16px;border-radius:8px;background:var(--wash);margin:20px 0 10px;overflow:hidden}.meter i{display:block;height:100%;background:var(--blue);border-radius:8px}.ml{display:flex;justify-content:space-between;gap:12px;font-size:15px;color:var(--mut)}.ml b{color:var(--ink)}
+.li2{display:grid;grid-template-columns:1fr 1fr;gap:18px}.li2 img{width:100%;border-radius:16px;display:block}.st{display:inline-block;font-size:13px;font-weight:700;color:#7A4B00;background:#FEF3D6;border-radius:8px;padding:5px 10px}
+footer{margin:60px 0 40px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--mut)}
+@media(max-width:900px){.eco{grid-template-columns:repeat(4,1fr)}.g3{grid-template-columns:1fr}.posts{grid-template-columns:repeat(5,46%);overflow-x:auto;margin:0 -16px;padding:0 16px 8px;scroll-snap-type:x proximity}.posts li{scroll-snap-align:center}}
+@media(max-width:760px){.w{padding:0 16px}.g2,.g32{grid-template-columns:1fr}.hero{background-size:cover;background-position:46% 50%}.hero:before{background:linear-gradient(180deg,rgba(20,12,9,.88) 0,rgba(20,12,9,.62) 48%,rgba(20,12,9,.72) 100%)}.hero>div{padding:22px 22px 24px;min-height:500px;gap:14px}h1.h{font-size:34px}.hero p{font-size:16px}
+.eco{grid-template-columns:1fr 1fr;gap:8px}.eco li{padding:12px}.two .tl+.tl{border-top:1px solid var(--line);padding-top:14px}.two{row-gap:14px}h2{font-size:24px}.card{padding:20px}.key{padding:0}.key li{grid-template-columns:1fr;gap:8px;padding:20px}.key strong{font-size:40px}.tl li{grid-template-columns:1fr;gap:1px}main{padding-top:26px}section+section{margin-top:44px}.login{margin:20px 16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.err{color:#B42318;font-size:14px;min-height:21px}</style></head><body>
+<div id="cx" class="login" hidden><div class="ph"><img src="logo.png" alt="Red Rock Mining"></div>
+<form><span class="wm">Morning<i>Way</i></span><div><h1>Espace client Red Rock Mining</h1><p class="s">Votre communication, mois après mois.</p></div>
+<label>Identifiant<input name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required></label><label>Mot de passe<input name="password" type="password" autocomplete="current-password" required></label>
+<label class="ck"><input name="memo" type="checkbox" checked> Se souvenir de moi sur cet appareil</label><p class="err" role="alert"></p><button>Se connecter</button></form></div>
+<div id="app" class="w" hidden></div>
+<script>
+(function(){var M='mw_rrm_acces',cx=document.getElementById('cx'),app=document.getElementById('app'),f=cx.querySelector('form'),err=cx.querySelector('.err'),bt=f.querySelector('button');
+function b64(s){s=s.replace(/-/g,'+').replace(/_/g,'/');while(s.length%4)s+='=';return Uint8Array.from(atob(s),function(c){return c.charCodeAt(0)})}
+function u64(a){var s='';new Uint8Array(a).forEach(function(x){s+=String.fromCharCode(x)});return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')}
+function oubli(){try{localStorage.removeItem(M);sessionStorage.removeItem(M)}catch(e){}}
+window.mwSortir=function(){oubli();location.reload()};
+function lire(u,t){return fetch(u,{cache:'no-store'}).then(function(r){if(!r.ok)throw{reseau:1};return r[t]()},function(){throw{reseau:1}})}
+function ouvrir(c){return Promise.all([crypto.subtle.importKey('raw',b64(c),'AES-GCM',false,['decrypt']),crypto.subtle.digest('SHA-256',new TextEncoder().encode('live:'+c)),lire('data.enc','arrayBuffer')]).then(function(r){
+ window.mwJeton=Array.from(new Uint8Array(r[1])).map(function(x){return('0'+x.toString(16)).slice(-2)}).join('').slice(0,32);var b=new Uint8Array(r[2]);return crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12)},r[0],b.slice(12))}).then(function(p){
+ app.innerHTML=new TextDecoder().decode(p);cx.hidden=true;app.hidden=false;scrollTo(0,0);var s=app.querySelector('script'),code=s.textContent;s.remove();(new Function(code))()})}
+function cle(id,mdp){return lire('acces.json','json').then(function(a){a=a.comptes[id.trim().toLowerCase()];if(!a)throw{};return crypto.subtle.importKey('raw',new TextEncoder().encode(mdp),'PBKDF2',false,['deriveKey']).then(function(k){return crypto.subtle.deriveKey({name:'PBKDF2',salt:b64(a.sel),iterations:a.iterations,hash:'SHA-256'},k,{name:'AES-GCM',length:256},false,['decrypt'])}).then(function(k){var w=b64(a.cle);return crypto.subtle.decrypt({name:'AES-GCM',iv:w.slice(0,12)},k,w.slice(12))}).then(u64)})}
+f.addEventListener('submit',function(e){e.preventDefault();err.textContent='';bt.disabled=true;bt.textContent='Connexion…';cle(f.username.value,f.password.value).then(function(c){return ouvrir(c).then(function(){try{(f.memo.checked?localStorage:sessionStorage).setItem(M,c)}catch(x){}})}).catch(function(x){console.warn(x);bt.disabled=false;bt.textContent='Se connecter';err.textContent=x&&x.reseau?'Pas de connexion. Vérifiez votre réseau, puis réessayez.':'Identifiant ou mot de passe incorrect.'})});
+var m=null;try{m=localStorage.getItem(M)||sessionStorage.getItem(M)}catch(e){}
+if(m)ouvrir(m).catch(function(x){cx.hidden=false;if(x&&x.reseau)err.textContent='Pas de connexion. Rechargez la page quand le réseau revient.';else{oubli();err.textContent='Votre accès a changé : reconnectez-vous.'}});else cx.hidden=false;
+})();
+</script></body></html>
